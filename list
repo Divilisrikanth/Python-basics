@@ -1,0 +1,13 @@
+mylist=["apple","banana","grapes","cherry"]
+for i in mylist:
+     print(i)
+mylist.append("orange")
+for j in mylist:
+    print("Items in list",j)
+    
+mylist.remove("grapes")
+
+for x in mylist:
+    print("after removing a n item from list",x)
+
+print(type(mylist))
